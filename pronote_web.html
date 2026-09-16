@@ -85,6 +85,26 @@
         color: black;
         text-decoration: underline;
     }
+
+
+    
+    .card a.disabled {
+        color: #aaaaaa !important;
+        border-radius: 6px;
+        cursor: not-allowed;
+        opacity: 1;
+    }
+
+    .card a.disabled img {
+        filter: grayscale(100%);
+    }
+
+    .card a.disabled small {
+        font-size: 11px;
+        font-weight: normal;
+        color: #999;
+    }
+
   </style>
 </head>
 <body>
@@ -93,9 +113,9 @@
     <div class="card">
         <h1>Méthode de connexion à Pronote WEB</h1>
 
-        <a href="https://0540042c.index-education.net/pronote/">
+        <a class="disabled" aria-disabled="true">
             <img src="logo/mbn-512.jpg" style="height: 48px; width: 48px;" alt="MBN">
-        Identifiants MBN
+            <span>Identifiants MBN<br><small>Option actuellement hors service</small></span>
         </a>
 
         <div class="divider"></div>
